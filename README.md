@@ -1,4 +1,4 @@
-#🔰Number Guessing Game (Python)<br>
+# 🔰Number Guessing Game (Python)<br>
 
 <b>A simple Python-based number guessing game where the computer randomly selects a number, 
 and the player tries to guess it within attempts.</b><br>
@@ -9,3 +9,5 @@ and the player tries to guess it within attempts.</b><br>
 ● Hint system (High / Low)<br>
 ● Attempt counter<br>
 ● Simple loop-based interaction<br>
+
+![Guessin Game](github.jpeg)
