@@ -10,4 +10,6 @@ and the player tries to guess it within attempts.</b><br>
 ● Attempt counter<br>
 ● Simple loop-based interaction<br>
 
+<b>🧾 Example Output</b><br>
+
 ![Guessin Game](github.jpeg)
